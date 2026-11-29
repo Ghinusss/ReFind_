@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- LAB ACT 6: needed to call the Firebase Firestore and ImgBB APIs over the internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- android:name=".ReFindApp" runs ReFindApp first: it loads saved reports
+         and applies the saved Light / Dark theme before any screen opens. -->
+    <application
+        android:name=".ReFindApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="ReFind"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ReFind">
+
+        <!-- First screen of the app (Login). MAIN + LAUNCHER means Android opens
+             this activity when the ReFind icon is tapped. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Every other screen must be declared here, or opening it with an Intent crashes the app -->
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".RegistrationActivity" />
+        <activity android:name=".HistoryActivity" />
+
+        <!-- Report lost / Report found form (contains the Lab Act 5 Toast) -->
+        <activity
+            android:name=".ReportActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".ItemListActivity" />
+        <activity android:name=".ItemDetailActivity" />
+    </application>
+
+</manifest>
