@@ -1,0 +1,44 @@
+<resources>
+    <!-- Brand -->
+    <color name="brand">#1B8A47</color>
+    <color name="brand_container">#E3F3E9</color>
+    <color name="on_brand">#FFFFFF</color>
+
+    <!-- Header (top bar) -->
+    <color name="header_bg">#1B8A47</color>
+    <color name="on_header">#FFFFFF</color>
+    <color name="on_header_muted">#D7EFE0</color>
+
+    <!-- Surfaces -->
+    <color name="app_bg">#F5F6F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0F2F5</color>
+    <color name="outline">#DCE0E5</color>
+    <color name="field_outline">#B9C0C8</color>
+
+    <!-- Text -->
+    <color name="text_primary">#121417</color>
+    <color name="text_secondary">#5F6873</color>
+
+    <!-- Status -->
+    <color name="lost">#C26A00</color>
+    <color name="lost_container">#FDF0DC</color>
+    <color name="lost_button">#E08A12</color>
+    <color name="found">#17803D</color>
+    <color name="found_container">#DFF3E6</color>
+
+    <!-- Claim states: PENDING (orange), RETURNED (blue), red notification dot -->
+    <color name="pending">#E65100</color>
+    <color name="on_pending">#FFFFFF</color>
+    <color name="returned">#1565C0</color>
+    <color name="returned_container">#E3F2FD</color>
+    <color name="rejected">#C62828</color>
+    <color name="dot_red">#E53935</color>
+
+    <!-- Notes -->
+    <color name="note_bg">#FFF7E0</color>
+    <color name="note_text">#6B5200</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

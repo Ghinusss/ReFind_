@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <group android:id="@+id/groupBrowse">
+        <item
+            android:id="@+id/drawer_lost"
+            android:icon="@drawable/ic_help"
+            android:title="Lost items" />
+        <item
+            android:id="@+id/drawer_found"
+            android:icon="@drawable/ic_check_circle"
+            android:title="Found items" />
+        <item
+            android:id="@+id/drawer_history"
+            android:icon="@drawable/ic_schedule"
+            android:title="My report history"
+            app:actionLayout="@layout/nav_dot" />
+        <item
+            android:id="@+id/drawer_claims"
+            android:icon="@drawable/ic_person"
+            android:title="My claims"
+            app:actionLayout="@layout/nav_dot" />
+        <item
+            android:id="@+id/drawer_all"
+            android:icon="@drawable/ic_search"
+            android:title="All reports" />
+    </group>
+
+    <group android:id="@+id/groupSettings">
+        <item
+            android:id="@+id/drawer_dark"
+            android:icon="@drawable/ic_dark_mode"
+            android:title="Dark mode"
+            app:actionLayout="@layout/nav_switch" />
+        <item
+            android:id="@+id/drawer_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Log out" />
+    </group>
+</menu>
